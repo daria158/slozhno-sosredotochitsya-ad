@@ -1,0 +1,19 @@
+:root {
+  /* Цвета тёмной темы (основная) */
+  --bg-color: #000028;
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --brand-color: #db00ff;
+  --highlight-color: #000028;
+  --secondary-color: #ff0070;
+  --secondary-color-transparent: #ff007040;
+
+  /* Фон */
+  --bg-image: url("../images/cover-image-dark.png");
+
+  /* Шрифт */
+  --font-family: "IBM Plex Mono", monospace;
+
+  /* REC */
+  --rec-visibility: visible;
+}
